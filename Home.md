@@ -9,7 +9,7 @@ I enrolled at Buckinghamshire New University as a Computing and Web development 
 
 ## CO550 Lesson : {THU 13:00}
 
-# Student Afternoon Teams 2022
+# CO550 Web Team Project 2022
 
 ## Team Name: Team 1
 | Name | Attendance  | Job Role | 
